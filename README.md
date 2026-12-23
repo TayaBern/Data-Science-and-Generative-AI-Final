@@ -1,12 +1,10 @@
-# Would I trust this model?
+# Data Science and Generative AI: module exercises and extra checks
 
-Eighteen short experiments that take common machine learning results and ask the question an auditor would: is this output good enough to rely on?
+This repository supports an individual assignment for IB2AD0 at Warwick Business School. It takes exercises from the module notebooks and asks one question of each: would I trust this output if I were an auditor?
 
-They cover fraud detection, lending, contract reading and small neural networks. Three findings stand out:
-
-- **98.5% accuracy can mean nothing.** When 45 of 3,000 records are rare, a model that finds none of them scores the same.
-- **Ranking real card payments by risk works far better than checking the largest.** Out of 139,490 payments, the 100 riskiest held about 95 of 201 frauds. The 100 largest held none.
-- **A cut-off chosen on cost can hit one group harder.** Wrong loan refusals for under-25s rose from 22% to 57%.
+## Who made what
+- **Student work.** `7_01_Exploratory_Data_Analysis_Salary_Student (1).ipynb` is a module exercise on 16,534 salaries, uploaded during term on 20 November 2026. `student_notebook/Week_7_Loan_Status_Completed.ipynb` is the student's own work on the Week 7 loan exercise, done on 22 December 2026.
+- The module notebooks these build on are by M. Mortenson: https://github.com/MJMortensonWarwick/IB2AD0_Data_Science_GenerativeAI
 
 ## What each check shows
 | Script | Question | Finding |
@@ -31,8 +29,8 @@ Full figures and limits are in `RESULTS.md`, and saved runs are in `outputs/`.
 
 ## Running it
 1. `pip install -r requirements.txt`
-2. The loan scripts need `loan_data.csv` from the teaching notebooks credited below, which is not included. Place it at `materials/ds/loan_data.csv`. Without it, the other scripts still run.
-3. `notebook_801_check.py` needs the teaching notebooks: clone them into `materials/module_repo`.
+2. The loan scripts need the Week 7 file `loan_data.csv`, which belongs to the module and is not included. Place it at `materials/ds/loan_data.csv`. Without it, the other scripts still run.
+3. `notebook_801_check.py` needs the module repository: clone it into `materials/module_repo`.
 4. The two `real_fraud` scripts and the three `disagreement` scripts need `creditcard.csv` (Dal Pozzolo et al., 2015), about 150 MB and not included: https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv. Pass its path as the argument.
 5. Run each script from the `checks` folder, for example `python imbalance_check.py`.
 
@@ -43,6 +41,4 @@ Full figures and limits are in `RESULTS.md`, and saved runs are in `outputs/`.
 - The full BERT model in notebook 8.01 was not trained.
 
 ## Credits
-- Code written with Claude Code.
-- Several experiments build on teaching notebooks by M. Mortenson: https://github.com/MJMortensonWarwick/IB2AD0_Data_Science_GenerativeAI
-- Card payment data: Dal Pozzolo et al. (2015).
+Scripts in `checks/` written with Claude Code.

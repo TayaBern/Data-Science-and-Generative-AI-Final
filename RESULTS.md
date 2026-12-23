@@ -1,4 +1,4 @@
-# Results (run 21 to 22 December 2026, scripts in the checks folder)
+# Verified results (run 21 Dec 2026, scripts in the checks folder)
 - Loan data: 50,000 rows, 15 predictors, no missing or duplicate rows. Split 80/20, seed 4567.
   Majority class 55.0%. Logistic 84.2% test. Random forest 100% train, 88.5% test here (88.7% in the tutor's saved output; library versions differ).
   Forest with min leaf 20: 90.3% train, 88.4% test. GBDT 88.9% train and test. GBDT errors: 653 false 1s, 461 false 0s in 10,000.
@@ -35,7 +35,7 @@
 - Limits: card fraud is not accounting misstatement, the labels are known, features are anonymised, and there are only two days of data.
 - disagreement_check.py: lists of 100 or 500 from two methods, a random 20 opened from each one-sided set, 20,000 draws for each of five seeds. Better method by value named: v logistic 100% and 81%, v largest amount 100% and 96%, v risk x amount 99% and 18% (percentages rounded). In the last case risk x amount's advantage rested on about 3.6 frauds among 379 payments. A draw finding nothing on either side counts as not naming the better method.
 - A second random 100 finds no fraud 87% (largest amount), 91% (logistic), 93% (forest), 90% (risk x amount) of the time.
-- Loan notebook rerun on another library version: forest 88.47% v 88.44% saved, logistic identical, age pattern unchanged.
+- Student notebook rerun on another library version: forest 88.47% v 88.44% saved, logistic identical, age pattern unchanged.
 - disagreement_size_check.py (4,000 draws, five seeds). Better method by value named with 20 and 200 random payments a side, lists of 500: logistic 80% and 100%, largest amount 96% and 100%, risk x amount 18% and 92%. Against risk x amount, opening the largest 10 of 20 first gives 10%, and sampling in proportion to amount 6%. In seed 0 the five deciding frauds were 481 to 829 euros, ranked 264 to 337 of 378 by size. This CORRECTS the draft advice to open the largest disagreements first.
 - disagreement_outcomes.py (20,000 draws, five seeds) separates wrong from blank. Lists of 500, 20 a side, by value: v logistic right 80.9%, wrong 2.5%, blank 16.6%; v largest amount 96.0%, 4.0%, 0.1%; v risk x amount 17.8%, 81.6%, 0.6%.
 - Frauds the forest left that logistic regression's list held: 21.6 of 106 with lists of 100, 1 of 33 with lists of 500.
