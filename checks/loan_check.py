@@ -1,4 +1,4 @@
-# Loan models: baseline split and models, plus extra checks
+# Week 7 loan notebook: same split and models as the seminar, plus extra checks
 import time, pandas as pd, numpy as np
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler

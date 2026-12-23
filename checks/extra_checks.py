@@ -1,4 +1,4 @@
-# Extra checks on the loan data.
+# Extra checks on the Week 7 loan data.
 # Choices (leaf size, model, threshold) use five-fold cross-validation on the training data only.
 # The test set is used once at the end, to report the chosen comparisons.
 import time, numpy as np, pandas as pd
