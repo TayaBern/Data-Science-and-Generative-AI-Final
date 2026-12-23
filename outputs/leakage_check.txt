@@ -1,0 +1,14 @@
+LABEL MEANING: mean by loan_status
+             credit_score  defaults_on_file  debt_to_income_ratio  annual_income     age  interest_rate
+loan_status                                                                                            
+0                 608.064             0.119                 0.342      44341.073  31.124         16.332
+1                 672.648             0.000                 0.240      54735.687  38.087         14.818
+share with status 1 when a default is on file: 0.0
+
+MILD LEAK: scaler fitted before vs after the split, loan data
+leaky 0.841
+clean 0.8412
+
+SERIOUS LEAK: SMOTE before vs after the split, 1% rare class
+leaky macro F1 [0.987 0.986 0.988] rare class recall [0.989 0.991 0.993]
+clean macro F1 [0.658 0.583 0.582] rare class recall [0.311 0.178 0.178]

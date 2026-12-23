@@ -1,0 +1,5 @@
+rare labels 151 with label noise switched off 100
+rare cases per test set {45}
+forest top 100: mean 17.6 range 13 22
+logistic top 100: mean 10.25 range 5 14
+splits where forest leads 20 of 20; seconds 19.1

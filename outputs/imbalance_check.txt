@@ -1,0 +1,11 @@
+test counts [2955   45]
+always predict normal              acc=0.985 prec1=0.000 rec1=0.000 macroF1=0.496 flagged=0
+logistic                           acc=0.985 prec1=1.000 rec1=0.022 macroF1=0.518 flagged=1 AP=0.084
+                                   review top 100 by score: finds 10 of 45
+logistic balanced                  acc=0.660 prec1=0.026 rec1=0.600 macroF1=0.421 flagged=1030 AP=0.065
+                                   review top 100 by score: finds 6 of 45
+random forest                      acc=0.985 prec1=1.000 rec1=0.022 macroF1=0.518 flagged=1 AP=0.163
+                                   review top 100 by score: finds 13 of 45
+GBDT                               acc=0.980 prec1=0.214 rec1=0.133 macroF1=0.577 flagged=28 AP=0.075
+                                   review top 100 by score: finds 10 of 45
+random sample of 100 finds on average 1.49

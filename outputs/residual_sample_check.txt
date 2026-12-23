@@ -1,0 +1,4 @@
+random sample of 25: chance of finding none of the 32 = 0.757, expected found = 0.28
+random sample of 60: chance of finding none of the 32 = 0.510, expected found = 0.66
+random sample of 100: chance of finding none of the 32 = 0.323, expected found = 1.10
+random sample of 200: chance of finding none of the 32 = 0.100, expected found = 2.21

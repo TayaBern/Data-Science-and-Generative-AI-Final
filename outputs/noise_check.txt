@@ -1,0 +1,2 @@
+with label noise  rare 45 of 3000 (1.50%) | top 100 finds mean 17.6 (range 13 to 22) | left in 2900 mean 27.4 (0.94%) | random 60 finds none: mean 0.56
+noise off         rare 30 of 3000 (1.00%) | top 100 finds mean 18.9 (range 15 to 23) | left in 2900 mean 11.1 (0.38%) | random 60 finds none: mean 0.79

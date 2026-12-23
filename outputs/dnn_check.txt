@@ -1,0 +1,7 @@
+train/test (353, 10) (89, 10)
+predict the training mean, test MSE: 5361.5
+linear regression, test MSE: 2900.2
+epochs=100 width=5 params=91 train MSE=[24840, 27636, 26279] test MSE=[22026, 24610, 23359]
+epochs=1000 width=5 params=91 train MSE=[3105, 2926, 3083] test MSE=[2951, 2881, 2929]
+epochs=1000 width=64 params=4929 train MSE=[2869, 2844, 2867] test MSE=[2824, 2786, 2837]
+seconds 27.1

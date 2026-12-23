@@ -1,0 +1,4 @@
+cut-off 0.5 under 25     label-1 applicants  589 wrongly refused 0.217 (95% bootstrap 0.183 to 0.251)
+cut-off 0.5 50 and over  label-1 applicants  801 wrongly refused 0.026 (95% bootstrap 0.016 to 0.037)
+cut-off 0.81 under 25     label-1 applicants  589 wrongly refused 0.565 (95% bootstrap 0.523 to 0.603)
+cut-off 0.81 50 and over  label-1 applicants  801 wrongly refused 0.129 (95% bootstrap 0.109 to 0.151)

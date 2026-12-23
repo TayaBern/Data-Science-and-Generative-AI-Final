@@ -1,0 +1,25 @@
+LABEL: default on file 2674 of which status 1: 0
+RATIO: payment/loan ratio quantiles 1%, 50%, 99%: [0.329, 0.333, 0.338] interest rate range 6.0 23.0
+
+CROSS-VALIDATION on 40,000 training rows (mean, sd of 5 folds)
+logistic        train acc 0.8383  validation acc 0.8377 (sd 0.0020)  AUC 0.9210
+forest          train acc 1.0000  validation acc 0.8834 (sd 0.0034)  AUC 0.9552
+forest leaf 20  train acc 0.9030  validation acc 0.8813 (sd 0.0044)  AUC 0.9545
+boosting        train acc 0.8903  validation acc 0.8874 (sd 0.0039)  AUC 0.9599
+
+THRESHOLD chosen on cross-validated training predictions, if a false 1 costs c times a false 0 (assumed ratios)
+cost ratio 1: threshold 0.49  test false 1s 671  false 0s 443
+cost ratio 5: threshold 0.81  test false 1s 138  false 0s 1501
+cost ratio 10: threshold 0.88  test false 1s 65  false 0s 2103
+
+TEST SET (10,000 rows)
+logistic                         acc 0.8423 false 1s 876 false 0s 701 | wrong 0 rate {'under 25': 0.292, '50 and over': 0.032} | predicted 1 rate {'under 25': 0.29, '50 and over': 0.842}
+boosting                         acc 0.8886 false 1s 653 false 0s 461 | wrong 0 rate {'under 25': 0.217, '50 and over': 0.026} | predicted 1 rate {'under 25': 0.287, '50 and over': 0.805}
+actual status 1 rate by age {'under 25': 0.293, '50 and over': 0.763}
+boosting without 1 field(s)      acc 0.8896 false 1s 648 false 0s 456 | wrong 0 rate {'under 25': 0.219, '50 and over': 0.027} | predicted 1 rate {'under 25': 0.285, '50 and over': 0.802}
+boosting without 3 field(s)      acc 0.8727 false 1s 709 false 0s 564 | wrong 0 rate {'under 25': 0.144, '50 and over': 0.049} | predicted 1 rate {'under 25': 0.356, '50 and over': 0.769}
+auto-decided above 90% or below 10%: 5505 disagreeing with label: 52
+
+logistic coefficients (standardised): {'age': 0.05, 'years_employed': 0.24, 'annual_income': 0.29, 'credit_score': 1.63, 'credit_history_years': 0.61, 'savings_assets': 0.08, 'current_debt': -0.4, 'defaults_on_file': -2.47, 'delinquencies_last_2yrs': -0.67, 'derogatory_marks': -0.45, 'loan_amount': 0.14, 'interest_rate': 0.35, 'debt_to_income_ratio': -1.11, 'loan_to_income_ratio': -0.42, 'payment_to_income_ratio': -0.42}
+without duplicate ratio: {'age': np.float64(0.05), 'years_employed': np.float64(0.24), 'annual_income': np.float64(0.29), 'credit_score': np.float64(1.63), 'credit_history_years': np.float64(0.61), 'savings_assets': np.float64(0.08), 'current_debt': np.float64(-0.41), 'defaults_on_file': np.float64(-2.51), 'delinquencies_last_2yrs': np.float64(-0.67), 'derogatory_marks': np.float64(-0.45), 'loan_amount': np.float64(0.14), 'interest_rate': np.float64(0.35), 'debt_to_income_ratio': np.float64(-1.1), 'loan_to_income_ratio': np.float64(-0.84)}
+seconds 45.1

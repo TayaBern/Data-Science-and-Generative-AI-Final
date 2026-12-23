@@ -1,0 +1,16 @@
+CODE  class CustomHeadModel(nn.Module):
+CODE  num_labels = 1 # Binary classification (positive: 0, negative: 1)
+CODE  custom_head = CustomHeadModel(embedding_dim, num_labels)
+CODE  epoch_loss = 0 # reset loss
+CODE  print(f"Epoch [{epoch+1}/{num_epochs}], Loss: {round(epoch_loss/len(train_loader), 4)}")
+CODE  example_text = "This is a great movie!"
+CODE  predictions = torch.argmax(logits, dim=1) # dim 0 is neurons, dim 1 is probability of each
+CODE  print_label = "positive" if predictions.item() == 0 else "negative"
+CODE  custom_head = CustomHeadModel(embedding_dim, num_labels)
+CODE  epoch_loss = 0
+CODE  print(f"Epoch [{epoch+1}/{num_epochs}], Loss: {round(epoch_loss/len(train_loader), 4)}")
+CODE  example_text = "This is a terrible movie!"
+CODE  predictions = torch.argmax(outputs, dim=1)
+CODE  print_label = "positive" if predictions.item() == 0 else "negative"
+argmax over one neuron, distinct answers: [0]
+threshold at 0 instead, distinct answers: [0, 1]

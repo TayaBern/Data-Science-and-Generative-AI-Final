@@ -1,0 +1,10 @@
+
+as generated: sample needed for a 95% chance of finding at least one missed case: median 304 (range 258 to 353) of 2,900
+  top 100 by risk only      finds 17.6 errors, 33% of error value (range 12% to 75%)
+  top 100 by risk x amount  finds 9.6 errors, 45% of error value (range 9% to 78%)
+  top 100 by amount only    finds 1.5 errors, 35% of error value (range 0% to 64%)
+
+random labels off: sample needed for a 95% chance of finding at least one missed case: median 691 (range 524 to 1009) of 2,900
+  top 100 by risk only      finds 18.9 errors, 69% of error value (range 32% to 92%)
+  top 100 by risk x amount  finds 11.5 errors, 75% of error value (range 58% to 92%)
+  top 100 by amount only    finds 1.2 errors, 30% of error value (range 0% to 73%)

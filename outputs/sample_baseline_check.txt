@@ -1,0 +1,2 @@
+as generated: no ranking 192 of 3,000 | after the top 100 are removed, about 27 left, 304 of 2,900 (1.6 times as many)
+random labels off: no ranking 284 of 3,000 | after the top 100 are removed, about 11 left, 691 of 2,900 (2.4 times as many)

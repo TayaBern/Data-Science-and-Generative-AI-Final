@@ -1,0 +1,14 @@
+day 1: 144,236 payments, 272 frauds | day 2: 139,490 payments, 201 frauds (0.144%), 26,122 euros of fraud
+no ranking: a random sample of 2,063 gives a 95% chance of finding one fraud
+
+budget 100
+  forest           finds 94.8 frauds (94 to 95), 31% of fraud value (30% to 36%) | rate left 0.076% | sample needed 3,876
+  logistic         finds 77.0 frauds (77 to 77), 12% of fraud value (12% to 12%) | rate left 0.089% | sample needed 3,326
+  forest x amount  finds 47.0 frauds (44 to 48), 59% of fraud value (57% to 59%) | rate left 0.110% | sample needed 2,685
+  amount only      finds 0.0 frauds (0 to 0), 0% of fraud value (0% to 0%) | rate left 0.144% | sample needed 2,061
+
+budget 500
+  forest           finds 167.6 frauds (167 to 168), 64% of fraud value (64% to 64%) | rate left 0.024% | sample needed 11,925
+  logistic         finds 150.0 frauds (150 to 150), 57% of fraud value (57% to 57%) | rate left 0.037% | sample needed 7,928
+  forest x amount  finds 76.2 frauds (75 to 77), 72% of fraud value (70% to 76%) | rate left 0.090% | sample needed 3,296
+  amount only      finds 1.0 frauds (1 to 1), 8% of fraud value (8% to 8%) | rate left 0.144% | sample needed 2,065

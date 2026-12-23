@@ -1,0 +1,35 @@
+139,490 payments, 201 frauds, 26,122 euros of fraud
+
+each rule chooses 100
+  forest v logistic: 10 largest plus 10 random from each side names the better rule by value 100% of the time (seeds 100% to 100%)
+  forest v logistic: on both lists 55.6, on one list only 44.4 each
+     first rule only: 39.4 frauds, 21% of value | second rule only: 21.6 frauds, 1% of value | both rules together: 116.4 frauds, 33% of value
+     opening a random 20 from each side names the better rule by value 100% of the time, by number 100% | random 50: 100% and 100%
+  forest v largest amount: 10 largest plus 10 random from each side names the better rule by value 100% of the time (seeds 100% to 100%)
+  forest v largest amount: on both lists 0.0, on one list only 100.0 each
+     first rule only: 94.8 frauds, 31% of value | second rule only: 0.0 frauds, 0% of value | both rules together: 94.8 frauds, 31% of value
+     opening a random 20 from each side names the better rule by value 100% of the time, by number 100% | random 50: 100% and 100%
+  forest v forest x amount: 10 largest plus 10 random from each side names the better rule by value 96% of the time (seeds 93% to 98%)
+  forest v forest x amount: on both lists 31.6, on one list only 68.4 each
+     first rule only: 64.2 frauds, 3% of value | second rule only: 16.4 frauds, 30% of value | both rules together: 111.2 frauds, 61% of value
+     opening a random 20 from each side names the better rule by value 99% of the time, by number 100% | random 50: 100% and 100%
+
+each rule chooses 500
+  forest v logistic: 10 largest plus 10 random from each side names the better rule by value 100% of the time (seeds 100% to 100%)
+  forest v logistic: on both lists 265.4, on one list only 234.6 each
+     first rule only: 18.6 frauds, 6% of value | second rule only: 1.0 frauds, 0% of value | both rules together: 168.6 frauds, 64% of value
+     opening a random 20 from each side names the better rule by value 81% of the time, by number 79% | random 50: 99% and 98%
+  forest v largest amount: 10 largest plus 10 random from each side names the better rule by value 98% of the time (seeds 98% to 98%)
+  forest v largest amount: on both lists 7.6, on one list only 492.4 each
+     first rule only: 167.6 frauds, 64% of value | second rule only: 1.0 frauds, 8% of value | both rules together: 168.6 frauds, 72% of value
+     opening a random 20 from each side names the better rule by value 96% of the time, by number 100% | random 50: 93% and 100%
+  forest v forest x amount: 10 largest plus 10 random from each side names the better rule by value 9% of the time (seeds 8% to 13%)
+  forest v forest x amount: on both lists 120.6, on one list only 379.4 each
+     first rule only: 95.0 frauds, 1% of value | second rule only: 3.6 frauds, 9% of value | both rules together: 171.2 frauds, 73% of value
+     opening a random 20 from each side names the better rule by value 18% of the time, by number 99% | random 50: 40% and 100%
+
+chance that a random second sample from what is left finds no fraud (forest seed average)
+  first 100 by largest amount   60: 92% 100: 87% 200: 75% 500: 49%
+  first 100 by logistic         60: 95% 100: 91% 200: 84% 500: 64%
+  first 100 by forest           60: 96% 100: 93% 200: 86% 500: 68%
+  first 100 by forest x amount  60: 94% 100: 90% 200: 80% 500: 57%

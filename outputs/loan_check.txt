@@ -1,0 +1,46 @@
+(50000, 16) missing 0 duplicates 0
+age                          int64
+years_employed             float64
+annual_income                int64
+credit_score                 int64
+credit_history_years       float64
+savings_assets               int64
+current_debt                 int64
+defaults_on_file             int64
+delinquencies_last_2yrs      int64
+derogatory_marks             int64
+loan_amount                  int64
+interest_rate              float64
+debt_to_income_ratio       float64
+loan_to_income_ratio       float64
+payment_to_income_ratio    float64
+loan_status                  int64
+                             mean       min        max
+age                         34.96     18.00      70.00
+years_employed               7.45      0.00      39.90
+annual_income            50062.89  15000.00  250000.00
+credit_score               643.61    348.00     850.00
+credit_history_years         8.17      0.00      30.00
+savings_assets            3595.62      0.00  300000.00
+current_debt             14290.44     60.00  163344.00
+defaults_on_file             0.05      0.00       1.00
+delinquencies_last_2yrs      0.55      0.00       9.00
+derogatory_marks             0.15      0.00       4.00
+loan_amount              33041.87    500.00  100000.00
+interest_rate               15.50      6.00      23.00
+debt_to_income_ratio         0.29      0.00       0.80
+loan_to_income_ratio         0.70      0.01       2.00
+payment_to_income_ratio      0.23      0.00       0.67
+loan_status                  0.55      0.00       1.00
+target share {1: 0.5505, 0: 0.4495}
+majority class test accuracy 0.55
+logistic             train acc=0.838 test acc=0.842 macroF1=0.840 AUC=0.925 cm=[[3619, 876], [701, 4804]]
+random forest        train acc=1.000 test acc=0.885 macroF1=0.884 AUC=0.958 cm=[[3891, 604], [542, 4963]]
+forest min leaf 20   train acc=0.903 test acc=0.884 macroF1=0.883 AUC=0.958 cm=[[3874, 621], [534, 4971]]
+GBDT                 train acc=0.889 test acc=0.889 macroF1=0.887 AUC=0.963 cm=[[3842, 653], [461, 5044]]
+permutation importance {'credit_score': 0.1751, 'debt_to_income_ratio': 0.1205, 'credit_history_years': 0.0362, 'defaults_on_file': 0.0322, 'delinquencies_last_2yrs': 0.0287, 'loan_to_income_ratio': 0.0209, 'interest_rate': 0.0105, 'years_employed': 0.0086}
+age 0-25: n=2013 actual 1 rate=0.293 predicted 1 rate=0.287 acc=0.878
+age 25-35: n=2999 actual 1 rate=0.506 predicted 1 rate=0.527 acc=0.872
+age 35-50: n=3938 actual 1 rate=0.659 predicted 1 rate=0.684 acc=0.899
+age 50-200: n=1050 actual 1 rate=0.763 predicted 1 rate=0.805 acc=0.918
+seconds 19.6

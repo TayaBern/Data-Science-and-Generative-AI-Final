@@ -1,0 +1,14 @@
+0 passive clauses among 3,000 for training (8 seeds)
+  familiar transformer  accuracy 1.000 | risky missed 0.0% (seeds 0% to 0%) | missed with score under 0.1 0.0% | safe wrongly flagged 0.0% | unknown words 0
+  familiar word counts  accuracy 0.841 | risky missed 30.5% (seeds 22% to 43%) | missed with score under 0.1 0.0% | safe wrongly flagged 10.9% | unknown words 0
+  familiar word pairs   accuracy 1.000 | risky missed 0.0% (seeds 0% to 0%) | missed with score under 0.1 0.0% | safe wrongly flagged 0.0% | unknown words 0
+  passive  transformer  accuracy 0.498 | risky missed 100.0% (seeds 100% to 100%) | missed with score under 0.1 100.0% | safe wrongly flagged 32.9% | unknown words 0
+  passive  word counts  accuracy 0.743 | risky missed 97.5% (seeds 95% to 100%) | missed with score under 0.1 0.0% | safe wrongly flagged 0.7% | unknown words 0
+  passive  word pairs   accuracy 0.498 | risky missed 100.0% (seeds 100% to 100%) | missed with score under 0.1 100.0% | safe wrongly flagged 32.9% | unknown words 0
+300 passive clauses among 3,000 for training (8 seeds)
+  familiar transformer  accuracy 1.000 | risky missed 0.1% (seeds 0% to 0%) | missed with score under 0.1 0.1% | safe wrongly flagged 0.0% | unknown words 0
+  familiar word counts  accuracy 0.840 | risky missed 31.9% (seeds 21% to 52%) | missed with score under 0.1 0.0% | safe wrongly flagged 10.6% | unknown words 0
+  familiar word pairs   accuracy 0.999 | risky missed 0.3% (seeds 0% to 1%) | missed with score under 0.1 0.0% | safe wrongly flagged 0.0% | unknown words 0
+  passive  transformer  accuracy 0.970 | risky missed 5.2% (seeds 0% to 13%) | missed with score under 0.1 2.0% | safe wrongly flagged 2.2% | unknown words 0
+  passive  word counts  accuracy 0.758 | risky missed 41.2% (seeds 17% to 62%) | missed with score under 0.1 0.0% | safe wrongly flagged 18.3% | unknown words 0
+  passive  word pairs   accuracy 0.551 | risky missed 87.5% (seeds 68% to 98%) | missed with score under 0.1 10.8% | safe wrongly flagged 30.2% | unknown words 0
