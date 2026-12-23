@@ -40,5 +40,4 @@ Full figures and limits are in `RESULTS.md`, and saved runs are in `outputs/`.
 - The notebook never defines `loan_status`. Reading status 1 as "approved" is an inference.
 - The full BERT model in notebook 8.01 was not trained.
 
-## Credits
-Scripts in `checks/` written with Claude Code.
+
